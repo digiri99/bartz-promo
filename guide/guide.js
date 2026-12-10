@@ -1,16 +1,25 @@
 const viewer = document.querySelector('#viewer');
-const picture = viewer.querySelector('img');
-document.querySelectorAll('figure a').forEach(link => {
-  link.addEventListener('click', event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || typeof viewer.showModal !== 'function') return;
-    event.preventDefault();
-    picture.src = link.href;
-    picture.alt = link.querySelector('img').alt;
-    viewer.showModal();
+if (viewer && typeof viewer.showModal === 'function') {
+  const picture = viewer.querySelector('img');
+  document.querySelectorAll('figure a').forEach(link => {
+    const thumbnail = link.querySelector('img');
+    if (!thumbnail) return;
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      picture.src = link.href;
+      picture.alt = thumbnail.alt;
+      viewer.showModal();
+      viewer.scrollTop = 0;
+    });
   });
-});
-viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
-viewer.addEventListener('close', () => { picture.removeAttribute('src'); });
+  viewer.addEventListener('click', event => {
+    if (event.target === viewer) viewer.close();
+  });
+  viewer.addEventListener('close', () => {
+    picture.removeAttribute('src');
+  });
+}
 const navigation = [...document.querySelectorAll('.toc a')];
 function setActive() {
   const section = navigation.find(link => link.hash === location.hash);
