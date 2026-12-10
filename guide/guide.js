@@ -1,6 +1,10 @@
 const viewer = document.querySelector('#viewer');
 if (viewer && typeof viewer.showModal === 'function') {
   const picture = viewer.querySelector('img');
+  const viewport = document.createElement('div');
+  viewport.className = 'viewer-viewport';
+  viewer.append(viewport);
+  viewport.append(picture);
   document.querySelectorAll('figure a').forEach(link => {
     const thumbnail = link.querySelector('img');
     if (!thumbnail) return;
@@ -10,7 +14,7 @@ if (viewer && typeof viewer.showModal === 'function') {
       picture.src = link.href;
       picture.alt = thumbnail.alt;
       viewer.showModal();
-      viewer.scrollTop = 0;
+      viewport.scrollTop = 0;
     });
   });
   viewer.addEventListener('click', event => {
