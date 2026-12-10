@@ -12,9 +12,13 @@ section:not(#giran) b,#giran article b{color:#f5d89b}.hint h3{margin:.3em 0 .5em
 #viewer .viewer-viewport{min-height:0;overflow:auto}
 #viewer button{margin:0;min-height:44px}
 .guide-table{margin:20px 0;overflow:auto;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
-.guide-table table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+.guide-table table{width:100%;table-layout:fixed;border-collapse:collapse;text-align:center;font-variant-numeric:tabular-nums}
 .guide-table caption{padding:12px 10px;text-align:left;font-weight:700;color:var(--gold)}
 .guide-table th,.guide-table td{border-top:1px solid var(--line);padding:8px 10px;white-space:nowrap}
 .guide-table thead{background:#1b2638}
-.guide-table td{text-align:right}
+.guide-table tr > th:first-child{text-align:left}
+.guide-table thead th:nth-child(1){width:32%}
+.guide-table thead th:nth-child(2){width:18%}
+.guide-table thead th:nth-child(3){width:22%}
+.guide-table thead th:nth-child(4){width:28%}
 @media(max-width:420px){.guide-table th,.guide-table td{padding:7px 5px;font-size:.85rem}}
