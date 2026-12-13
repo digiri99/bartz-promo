@@ -38,3 +38,16 @@ section:not(#giran) b,#giran article b{color:#f5d89b}.hint h3{margin:.3em 0 .5em
 
 .start-skill{max-width:800px;margin:16px 0 0;scroll-margin-top:5rem}
 .start-skill img{display:block;width:100%;height:auto}
+
+.guide-topic-grid{display:grid;gap:22px}
+.guide-topic-group{padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+.guide-topic-group h2{margin:0 0 6px;font-size:1.12rem;color:var(--gold)}
+.guide-topic,.guide-npc{scroll-margin-top:5rem;border-top:1px solid var(--line)}
+.guide-details .guide-topic > summary,.guide-details .guide-npc > summary{width:auto;min-height:44px;color:var(--text);padding:10px 4px}
+.guide-details .guide-topic[open] > summary,.guide-details .guide-npc[open] > summary{color:var(--gold)}
+.guide-topic-body{padding:4px 4px 16px;overflow-wrap:anywhere}
+.guide-topic-body > :first-child{margin-top:0}
+.guide-topic-body > :last-child{margin-bottom:0}
+.guide-topic-links{display:flex;flex-wrap:wrap;gap:6px 16px;padding:12px 4px 0;border-top:1px solid var(--line)}
+#giran article,#giran .scroll-guide{display:block;padding:0;margin:0;border:0;background:transparent}
+@media(max-width:520px){.guide-topic-group{padding:10px 12px}.guide-topic-body{padding-inline:0}}

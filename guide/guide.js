@@ -35,10 +35,19 @@ setActive();
 
 function openLinkedGuideSection() {
   const target = document.getElementById(location.hash.slice(1));
-  const details = target?.closest('details.guide-details');
-  if (!details || details.open) return;
-  details.open = true;
-  requestAnimationFrame(() => target.scrollIntoView());
+  if (!target) return;
+  let changed = false;
+  for (let parent = target; parent; parent = parent.parentElement) {
+    if (parent.matches('details[data-guide-disclosure]') && !parent.open) {
+      parent.open = true;
+      changed = true;
+    }
+  }
+  if (changed) requestAnimationFrame(() => target.scrollIntoView());
 }
 window.addEventListener('hashchange', openLinkedGuideSection);
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (link && link.hash === location.hash) openLinkedGuideSection();
+});
 openLinkedGuideSection();
