@@ -22,3 +22,16 @@ section:not(#giran) b,#giran article b{color:#f5d89b}.hint h3{margin:.3em 0 .5em
 .guide-table thead th:nth-child(3){width:22%}
 .guide-table thead th:nth-child(4){width:28%}
 @media(max-width:420px){.guide-table th,.guide-table td{padding:7px 5px;font-size:.85rem}}
+
+.start-guide{padding-top:24px;padding-bottom:12px}
+.start-steps{list-style:none;counter-reset:start-step;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin:0;padding:0}
+.start-steps li{counter-increment:start-step;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+.start-steps h2{font-size:1.05rem;line-height:1.4;margin:0;color:var(--gold)}
+.start-steps h2::before{content:counter(start-step) ". ";font-variant-numeric:tabular-nums}
+.start-steps p{margin:8px 0}
+.start-steps a,.start-coupon a{display:inline-block;margin-right:12px}
+.start-coupon{margin:14px 0 4px}
+.guide-details{margin-bottom:32px}
+.guide-details summary{width:fit-content;cursor:pointer;color:var(--gold);font-weight:700;padding:10px 0}
+.guide-details .layout{padding-top:14px}
+#start,#first-transfer{scroll-margin-top:5rem}

@@ -32,3 +32,13 @@ function setActive() {
 }
 window.addEventListener('hashchange', setActive);
 setActive();
+
+function openLinkedGuideSection() {
+  const target = document.getElementById(location.hash.slice(1));
+  const details = target?.closest('details.guide-details');
+  if (!details || details.open) return;
+  details.open = true;
+  requestAnimationFrame(() => target.scrollIntoView());
+}
+window.addEventListener('hashchange', openLinkedGuideSection);
+openLinkedGuideSection();
