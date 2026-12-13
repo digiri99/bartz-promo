@@ -33,7 +33,6 @@ section:not(#giran) b,#giran article b{color:#f5d89b}.hint h3{margin:.3em 0 .5em
 .start-coupon{margin:14px 0 4px}
 .guide-details{margin-bottom:32px}
 .guide-details summary{width:fit-content;cursor:pointer;color:var(--gold);font-weight:700;padding:10px 0}
-.guide-details .layout{padding-top:14px}
 #start,#first-transfer{scroll-margin-top:5rem}
 
 .start-skill{max-width:800px;margin:16px 0 0;scroll-margin-top:5rem}
@@ -51,3 +50,18 @@ section:not(#giran) b,#giran article b{color:#f5d89b}.hint h3{margin:.3em 0 .5em
 .guide-topic-links{display:flex;flex-wrap:wrap;gap:6px 16px;padding:12px 4px 0;border-top:1px solid var(--line)}
 #giran article,#giran .scroll-guide{display:block;padding:0;margin:0;border:0;background:transparent}
 @media(max-width:520px){.guide-topic-group{padding:10px 12px}.guide-topic-body{padding-inline:0}}
+
+.guide-details > .guide-details-toggle{display:flex;width:100%;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:13px 16px;border:1px solid #735c38;border-radius:9px;background:var(--panel);color:var(--gold);list-style:none}
+.guide-details-toggle::-webkit-details-marker{display:none}
+.guide-details-toggle:hover{background:#1b2638}
+.guide-details-toggle:focus-visible,.guide-topic-jump a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.guide-details-toggle strong,.guide-details-toggle small{display:block}
+.guide-details-toggle strong{font-size:1.1rem}
+.guide-details-toggle small{color:var(--muted);font-size:.9rem;font-weight:400}
+.guide-details-arrow{flex:none;width:10px;height:10px;margin-right:3px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.guide-details[open] > .guide-details-toggle .guide-details-arrow{transform:rotate(-135deg)}
+.guide-topic-jump{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.guide-topic-jump a{display:flex;align-items:center;min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--text);text-decoration:none}
+.guide-topic-jump a:hover,.guide-topic-jump a:focus-visible{border-color:var(--gold);color:var(--gold)}
+.guide-topic-group{scroll-margin-top:5rem}
+.guide-details .guide-topic > summary:hover,.guide-details .guide-npc > summary:hover{color:var(--gold)}
