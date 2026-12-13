@@ -35,3 +35,6 @@ section:not(#giran) b,#giran article b{color:#f5d89b}.hint h3{margin:.3em 0 .5em
 .guide-details summary{width:fit-content;cursor:pointer;color:var(--gold);font-weight:700;padding:10px 0}
 .guide-details .layout{padding-top:14px}
 #start,#first-transfer{scroll-margin-top:5rem}
+
+.start-skill{max-width:800px;margin:16px 0 0;scroll-margin-top:5rem}
+.start-skill img{display:block;width:100%;height:auto}
