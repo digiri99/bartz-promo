@@ -81,3 +81,5 @@ section:not(#giran) b,#giran article b{color:#f5d89b}.hint h3{margin:.3em 0 .5em
 .skill-game .skill-game-window{position:relative;display:block;overflow:hidden;aspect-ratio:267/78;margin:0;border-radius:5px}
 .skill-game .skill-game-window img{position:absolute;width:650.187%;height:auto;max-width:none;left:-368.539%;top:-561.538%}
 .skill-game figcaption{padding:5px 0;font-size:.85rem}
+
+.skill-learn-steps li+li{margin-top:8px}
