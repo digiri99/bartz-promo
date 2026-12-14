@@ -79,7 +79,14 @@ section:not(#giran) b,#giran article b{color:#f5d89b}.hint h3{margin:.3em 0 .5em
 
 .skill-game{max-width:300px;margin:12px 0;scroll-margin-top:5rem}
 .skill-game .skill-game-window{position:relative;display:block;overflow:hidden;aspect-ratio:267/78;margin:0;border-radius:5px}
-.skill-game .skill-game-window img{position:absolute;width:650.187%;height:auto;max-width:none;left:-368.539%;top:-561.538%}
+.skill-game .skill-game-window img{position:absolute;width:580.35%;height:auto;max-width:none;left:-326.72%;top:-627.25%}
 .skill-game figcaption{padding:5px 0;font-size:.85rem}
 
 .skill-learn-steps li+li{margin-top:8px}
+.current-capture{max-width:var(--capture-width);margin:10px 0 16px}
+.current-capture a{position:relative;display:block;overflow:hidden;aspect-ratio:var(--capture-ratio)}
+.current-capture img{position:absolute;width:var(--capture-scale);height:auto;max-width:none;left:var(--capture-left);top:var(--capture-top)}
+.capture-mission{--capture-width:865px;--capture-ratio:865/629;--capture-scale:194.57%;--capture-left:-46.82%;--capture-top:-39.43%}
+.capture-skill-open{--capture-width:280px;--capture-ratio:280/520;--capture-scale:601.07%;--capture-left:-339.29%;--capture-top:-5.38%}
+.capture-skill-menu{--capture-width:288px;--capture-ratio:288/398;--capture-scale:584.38%;--capture-left:-421.88%;--capture-top:-6.78%}
+.capture-skill-confirm{--capture-width:319px;--capture-ratio:319/267;--capture-scale:527.59%;--capture-left:-427.58%;--capture-top:-10.11%}
