@@ -90,3 +90,16 @@ section:not(#giran) b,#giran article b{color:#f5d89b}.hint h3{margin:.3em 0 .5em
 .capture-skill-open{--capture-width:280px;--capture-ratio:280/520;--capture-scale:601.07%;--capture-left:-339.29%;--capture-top:-5.38%}
 .capture-skill-menu{--capture-width:288px;--capture-ratio:288/398;--capture-scale:584.38%;--capture-left:-421.88%;--capture-top:-6.78%}
 .capture-skill-confirm{--capture-width:319px;--capture-ratio:319/267;--capture-scale:527.59%;--capture-left:-427.58%;--capture-top:-10.11%}
+
+.hero-actions,.adventure-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.guide-button{border:1px solid #c8aa71;border-radius:5px;padding:.6em 1em;color:var(--gold);background:#111927;text-decoration:none;font-weight:700}
+.hero-actions .cta{margin-top:0}
+.coupon-deadline{display:inline-block;color:var(--muted);font-size:.92em;margin-right:10px}
+.adventure-guide{display:grid;gap:16px;margin-bottom:30px}
+.adventure-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,310px);align-items:center;gap:24px 36px;margin:0;padding:clamp(16px,3.2vw,34px);border:1px solid var(--line);border-radius:12px;background:linear-gradient(120deg,#151e2d,var(--panel) 70%);scroll-margin-top:22px}
+.adventure-card h2{margin-bottom:6px;color:var(--gold)}
+.adventure-condition{margin:0;color:var(--muted)}
+.adventure-copy li+li{margin-top:.6em}
+.adventure-capture{width:min(100%,300px);justify-self:center;margin:0}
+.capture-raid-menu,.capture-coin-menu{--capture-width:300px;--capture-ratio:336/432;--capture-scale:500.89%;--capture-left:-27.38%;--capture-top:-79.86%}
+@media(max-width:700px){.adventure-card{grid-template-columns:minmax(0,1fr);gap:16px}.adventure-capture{justify-self:start}.hero:has(.hero-actions){padding-block:40px}}
