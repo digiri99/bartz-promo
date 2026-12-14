@@ -65,3 +65,9 @@ section:not(#giran) b,#giran article b{color:#f5d89b}.hint h3{margin:.3em 0 .5em
 .guide-topic-jump a:hover,.guide-topic-jump a:focus-visible{border-color:var(--gold);color:var(--gold)}
 .guide-topic-group{scroll-margin-top:5rem}
 .guide-details .guide-topic > summary:hover,.guide-details .guide-npc > summary:hover{color:var(--gold)}
+
+.start-route{margin:8px 0;padding:4px 10px;background:var(--bg);border-radius:6px}
+.start-route div{display:grid;grid-template-columns:4.25rem minmax(0,1fr);gap:4px;padding:3px 0}
+.start-route dt{color:var(--gold);font-weight:700}
+.start-route dd{margin:0}
+#first-mission,#mission-travel-screen,#mission-travel-reopen{scroll-margin-top:5rem}
