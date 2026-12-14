@@ -35,8 +35,6 @@ section:not(#giran) b,#giran article b{color:#f5d89b}.hint h3{margin:.3em 0 .5em
 .guide-details summary{width:fit-content;cursor:pointer;color:var(--gold);font-weight:700;padding:10px 0}
 #start,#first-transfer{scroll-margin-top:5rem}
 
-.start-skill{max-width:800px;margin:16px 0 0;scroll-margin-top:5rem}
-.start-skill img{display:block;width:100%;height:auto}
 
 .guide-topic-grid{display:grid;gap:22px}
 .guide-topic-group{padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
@@ -78,3 +76,8 @@ section:not(#giran) b,#giran article b{color:#f5d89b}.hint h3{margin:.3em 0 .5em
 .start-after .start-route div{padding-block:6px}
 .growth-route{max-width:35rem}
 #growth-after-transfer{scroll-margin-top:5rem}
+
+.skill-game{max-width:300px;margin:12px 0;scroll-margin-top:5rem}
+.skill-game .skill-game-window{position:relative;display:block;overflow:hidden;aspect-ratio:267/78;margin:0;border-radius:5px}
+.skill-game .skill-game-window img{position:absolute;width:650.187%;height:auto;max-width:none;left:-368.539%;top:-561.538%}
+.skill-game figcaption{padding:5px 0;font-size:.85rem}
