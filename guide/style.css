@@ -71,3 +71,10 @@ section:not(#giran) b,#giran article b{color:#f5d89b}.hint h3{margin:.3em 0 .5em
 .start-route dt{color:var(--gold);font-weight:700}
 .start-route dd{margin:0}
 #first-mission,#mission-travel-screen,#mission-travel-reopen{scroll-margin-top:5rem}
+
+.start-after{margin:16px 0 0;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:8px;scroll-margin-top:5rem}
+.start-after h2{margin:0;font-size:1.12rem;color:var(--gold)}
+.start-after .start-route{margin-bottom:0;background:transparent;padding-inline:0}
+.start-after .start-route div{padding-block:6px}
+.growth-route{max-width:35rem}
+#growth-after-transfer{scroll-margin-top:5rem}
