@@ -103,3 +103,19 @@ section:not(#giran) b,#giran article b{color:#f5d89b}.hint h3{margin:.3em 0 .5em
 .adventure-capture{width:min(100%,300px);justify-self:center;margin:0}
 .capture-raid-menu,.capture-coin-menu{--capture-width:300px;--capture-ratio:336/432;--capture-scale:500.89%;--capture-left:-27.38%;--capture-top:-79.86%}
 @media(max-width:700px){.adventure-card{grid-template-columns:minmax(0,1fr);gap:16px}.adventure-capture{justify-self:start}.hero:has(.hero-actions){padding-block:40px}}
+
+#patch-2026-12-26 .patch-dialogues {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 320px));
+  gap: 16px;
+  margin: 16px 0;
+}
+
+#patch-2026-12-26 .patch-dialogues figure {
+  margin: 0;
+  max-width: 320px;
+}
+
+#patch-2026-12-26 .patch-banner {
+  max-width: 440px;
+}
