@@ -23,8 +23,8 @@ async function selectLanguage(language) {
   options.forEach(option => option.setAttribute('aria-pressed', String(option.dataset.language === language)));
   if (trailer && trailerLanguage !== language) {
     const suffix = language === 'en' ? '-en' : '';
-    trailer.poster = `images/bartz-server-trailer${suffix}.jpg`;
-    trailer.src = `images/bartz-server-trailer${suffix}.mp4`;
+    trailer.poster = `images/bartz-server-trailer${suffix}.jpg?v=language`;
+    trailer.src = `images/bartz-server-trailer${suffix}.mp4?v=language`;
     trailerLanguage = language;
   }
   copy.textContent = strings.label;
