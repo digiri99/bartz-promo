@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="바츠 NEW ERA 한글·영문 서버 홍보문 복사">
+<title>홍보문 복사 · BARTZ NEW ERA</title>
+<link rel="stylesheet" href="style.css?v=20261226-dialog-size">
+<script defer src="promotion-copy.js"></script>
+<style>
+.promotion-page { width: min(740px, calc(100% - 32px)); padding: 36px 0 52px; }
+.promotion-page h1 { margin-bottom: .2em; }
+.promotion-page p { color: var(--muted); }
+.promotion-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 20px 0 12px; }
+.promotion-controls button { font: inherit; padding: 7px 16px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--text); cursor: pointer; }
+.promotion-controls button[aria-pressed="true"], .promotion-controls .copy-button { border-color: var(--gold); color: var(--gold); }
+.promotion-controls button:disabled { opacity: .6; cursor: default; }
+.promotion-controls .copy-button { margin-inline-start: auto; background: var(--gold); color: #19140e; font-weight: 700; }
+.promotion-preview { display: block; width: 100%; min-height: 340px; resize: vertical; padding: 20px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--text); font: inherit; line-height: 1.6; }
+#copy-status { min-height: 1.7em; margin: .5em 0; }
+.promotion-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="brand" href="./">BARTZ NEW ERA</a><a href="promotion-rewards.html#instructions">홍보 보상</a></div></header>
+<main class="wrap promotion-page">
+<h1>홍보문 복사</h1>
+<p>게시할 언어를 고른 뒤 복사하세요.</p>
+<div class="promotion-controls">
+<button type="button" data-language="ko" aria-pressed="true">한국어</button>
+<button type="button" data-language="en" aria-pressed="false" lang="en">English</button>
+<button type="button" id="copy-promotion" class="copy-button" disabled>홍보문 복사</button>
+</div>
+<textarea id="promotion-preview" class="promotion-preview" aria-label="홍보문 미리보기" spellcheck="false" readonly></textarea>
+<p id="copy-status" role="status"></p>
+<nav class="promotion-links" aria-label="텍스트 원본과 다운로드">
+<a href="promotion-copy.txt">한글 텍스트</a>
+<a href="promotion-copy-en.txt" lang="en">English text</a>
+<a href="https://bartz.thehumanday.com/download">클라이언트 다운로드</a>
+</nav>
+</main>
+</body>
+</html>
