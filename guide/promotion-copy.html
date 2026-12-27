@@ -3,41 +3,67 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="바츠 NEW ERA 한글·영문 서버 홍보문 복사">
-<title>홍보문 복사 · BARTZ NEW ERA</title>
+<meta name="description" content="바츠 NEW ERA 하이파이브 x1. 첫 무기를 고르고 1인 던전부터 레이드까지.">
+<meta property="og:title" content="BARTZ NEW ERA · 하이파이브 x1">
+<meta property="og:description" content="첫 무기는 직접 고르고, 첫 던전은 혼자서도.">
+<meta property="og:image" content="https://guide.thehumanday.com/guide/hero.png">
+<title>BARTZ NEW ERA · 하이파이브 x1</title>
 <link rel="stylesheet" href="style.css?v=20261226-dialog-size">
-<script defer src="promotion-copy.js"></script>
-<style>
-.promotion-page { width: min(740px, calc(100% - 32px)); padding: 36px 0 52px; }
-.promotion-page h1 { margin-bottom: .2em; }
-.promotion-page p { color: var(--muted); }
-.promotion-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 20px 0 12px; }
-.promotion-controls button { font: inherit; padding: 7px 16px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--text); cursor: pointer; }
-.promotion-controls button[aria-pressed="true"], .promotion-controls .copy-button { border-color: var(--gold); color: var(--gold); }
-.promotion-controls button:disabled { opacity: .6; cursor: default; }
-.promotion-controls .copy-button { margin-inline-start: auto; background: var(--gold); color: #19140e; font-weight: 700; }
-.promotion-preview { display: block; width: 100%; min-height: 340px; resize: vertical; padding: 20px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--text); font: inherit; line-height: 1.6; }
-#copy-status { min-height: 1.7em; margin: .5em 0; }
-.promotion-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
-</style>
+<link rel="stylesheet" href="promotion.css">
+<script defer src="promotion-copy.js?v=landing"></script>
 </head>
-<body>
-<header class="bar"><div class="wrap"><a class="brand" href="./">BARTZ NEW ERA</a><a href="promotion-rewards.html#instructions">홍보 보상</a></div></header>
-<main class="wrap promotion-page">
-<h1>홍보문 복사</h1>
-<p>게시할 언어를 고른 뒤 복사하세요.</p>
-<div class="promotion-controls">
+<body class="promotion-body">
+<header class="bar"><div class="wrap promotion-header">
+<a class="brand" href="./">BARTZ NEW ERA</a>
+<div class="promotion-controls" aria-label="Language">
 <button type="button" data-language="ko" aria-pressed="true">한국어</button>
 <button type="button" data-language="en" aria-pressed="false" lang="en">English</button>
-<button type="button" id="copy-promotion" class="copy-button" disabled>홍보문 복사</button>
 </div>
-<textarea id="promotion-preview" class="promotion-preview" aria-label="홍보문 미리보기" spellcheck="false" readonly></textarea>
-<p id="copy-status" role="status"></p>
-<nav class="promotion-links" aria-label="텍스트 원본과 다운로드">
-<a href="promotion-copy.txt">한글 텍스트</a>
-<a href="promotion-copy-en.txt" lang="en">English text</a>
-<a href="https://bartz.thehumanday.com/download">클라이언트 다운로드</a>
-</nav>
+</div></header>
+<main class="wrap promotion-page">
+<div data-edition="ko">
+  <section class="promotion-hero">
+    <div>
+      <p class="promotion-rate">리니지2 하이파이브 · 기본 경험치 x1</p>
+      <h1>첫 무기는 직접 고르고,<br>첫 던전은 혼자서도.</h1>
+      <p class="promotion-intro">오랜만에 돌아왔다면 성장 미션부터. 그렘린 두 마리로 시작해 첫 장비를 갖추고, 내 속도에 맞춰 아덴을 모험하세요.</p>
+      <div class="promotion-actions"><a class="promo-primary" href="https://bartz.thehumanday.com/download">클라이언트 다운로드</a><a href="./">초보자 가이드</a></div>
+    </div>
+  </section>
+  <div class="promotion-features">
+<article><img src="images/20261216-growth-first-claim.jpg" alt="성장 미션 보상 화면" width="360" height="160" loading="lazy"><div><h2>첫 무기는 직접 선택</h2><p>1~52레벨 성장 미션이 다음 사냥터를 안내합니다. 미션 보상으로 받은 무기 선택 상자에서 내 직업에 맞는 무기를 고르세요.</p></div></article>
+<article><img src="images/solo-adventure-entrance.jpg" alt="1인 모험 던전 입장 화면" width="360" height="160" loading="lazy"><div><h2>혼자서도 던전부터</h2><p>파티가 없는 날은 1인 모험과 일일 던전을 돌고, 함께할 땐 기란·아덴에서 레이드에 도전하세요.</p></div></article>
+<article><img src="images/20261214-aden-consignment-now.jpg" alt="게임 내 판매 대행 화면" width="360" height="160" loading="lazy"><div><h2>사냥한 장비가 다음 장비로</h2><p>모은 장비를 컬렉션에 등록하거나 판매 대행으로 거래하세요. 내장 자동사냥에서 범위와 스킬도 설정할 수 있습니다.</p></div></article>
+  </div>
+  <p class="promotion-steps">압축 풀기 → BARTZ.exe 업데이트 → 런처에서 계정 생성 <a href="https://discord.gg/WTdp2XT3WH">디스코드 입장</a></p>
+</div>
+<div data-edition="en" lang="en" hidden>
+  <section class="promotion-hero">
+    <div>
+      <p class="promotion-rate">LINEAGE II HIGH FIVE · BASE XP x1</p>
+      <h1>Pick your first weapon.<br>Run your first dungeon solo.</h1>
+      <p class="promotion-intro">Start with two gremlins, earn your first set of gear, and explore Aden at your own pace.</p>
+      <div class="promotion-actions"><a class="promo-primary" href="https://bartz.thehumanday.com/download">Download Client</a><a href="https://bartz.thehumanday.com/guide">Beginner Guide</a></div>
+    </div>
+  </section>
+  <div class="promotion-features">
+<article><img src="images/20261216-growth-first-claim.jpg" alt="Growth Mission rewards" width="360" height="160" loading="lazy"><div><h2>Pick your first weapon</h2><p>Level 1–52 Growth Missions point you to the next hunting spot. Open a weapon selection chest and choose a weapon for your class.</p></div></article>
+<article><img src="images/solo-adventure-entrance.jpg" alt="Solo dungeon entrance" width="360" height="160" loading="lazy"><div><h2>Dungeons on your schedule</h2><p>Enter solo adventures and daily dungeons. When friends are online, meet in Giran or Aden and take on a raid.</p></div></article>
+<article><img src="images/20261214-aden-consignment-now.jpg" alt="In-game consignment market" width="360" height="160" loading="lazy"><div><h2>Put your loot to work</h2><p>Add gear to collections or trade it through consignment. Set your skills and range with built-in auto hunting.</p></div></article>
+  </div>
+  <p class="promotion-steps">Extract → Update with BARTZ.exe → Create an account in the launcher <a href="https://discord.gg/WTdp2XT3WH">Join Discord</a></p>
+</div>
+<details class="promotion-share">
+  <summary><span data-edition="ko">홍보 게시글 복사</span><span data-edition="en" lang="en" hidden>Copy a post to share</span></summary>
+  <div class="promotion-controls"><button type="button" id="copy-promotion" class="copy-button" disabled>홍보문 복사</button></div>
+  <textarea id="promotion-preview" class="promotion-preview" aria-label="Promotion text" spellcheck="false" readonly></textarea>
+  <p id="copy-status" role="status"></p>
+  <nav class="promotion-links" aria-label="Promotion resources">
+    <a href="promotion-copy.txt">한글 텍스트</a>
+    <a href="promotion-copy-en.txt" lang="en">English text</a>
+    <a href="promotion-rewards.html#instructions"><span data-edition="ko">홍보 보상</span><span data-edition="en" lang="en" hidden>Promotion rewards</span></a>
+  </nav>
+</details>
 </main>
 </body>
 </html>

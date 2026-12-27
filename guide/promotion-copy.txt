@@ -1,9 +1,10 @@
 바츠 NEW ERA · 리니지2 하이파이브 x1
 
-처음이라면 성장 미션부터. 1~52레벨 미션을 따라 사냥터를 찾고 장비 보상을 받으세요.
-혼자서는 1인 모험과 일일 던전, 파티로는 레이드에 도전하세요. 내장 자동사냥, 장비 컬렉션, 판매 대행을 이용할 수 있습니다.
+첫 무기는 직접 고르고, 첫 던전은 혼자서도.
 
-다운로드 → 압축 해제 → BARTZ.exe 업데이트 → 계정 생성
-클라이언트: https://bartz.thehumanday.com/download
-초보자 가이드: https://bartz.thehumanday.com/guide
-디스코드: https://discord.gg/WTdp2XT3WH
+그렘린 두 마리로 시작하세요. 1~52레벨 성장 미션이 사냥터를 안내하고, 무기 선택 상자로 내 직업에 맞는 첫 무기를 고를 수 있어요.
+혼자 접속한 날은 1인 모험과 일일 던전, 친구가 모이면 기란·아덴에서 파티 레이드. 사냥에서 얻은 장비는 컬렉션에 등록하거나 판매 대행으로 거래할 수 있어요.
+
+게임 화면과 시작 안내 · https://guide.thehumanday.com/guide/promotion-copy.html
+클라이언트 다운로드 · https://bartz.thehumanday.com/download
+디스코드 · https://discord.gg/WTdp2XT3WH

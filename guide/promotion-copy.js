@@ -16,6 +16,8 @@ async function selectLanguage(language) {
   selected = language;
   const version = ++loadVersion;
   const strings = languages[language];
+  document.documentElement.lang = language;
+  document.querySelectorAll('[data-edition]').forEach(edition => { edition.hidden = edition.dataset.edition !== language; });
   options.forEach(option => option.setAttribute('aria-pressed', String(option.dataset.language === language)));
   copy.textContent = strings.label;
   copy.lang = preview.lang = status.lang = language;
@@ -49,4 +51,5 @@ copy.addEventListener('click', async () => {
   }
 });
 
-selectLanguage('ko');
+const requestedLanguage = new URLSearchParams(window.location.search).get('lang');
+selectLanguage(requestedLanguage === 'en' ? 'en' : 'ko');
