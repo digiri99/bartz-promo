@@ -9,6 +9,8 @@ const options = document.querySelectorAll('[data-language]');
 const copy = document.getElementById('copy-promotion');
 const preview = document.getElementById('promotion-preview');
 const status = document.getElementById('copy-status');
+const trailer = document.getElementById('server-trailer');
+let trailerLanguage = 'ko';
 let selected = 'ko';
 let loadVersion = 0;
 
@@ -19,6 +21,12 @@ async function selectLanguage(language) {
   document.documentElement.lang = language;
   document.querySelectorAll('[data-edition]').forEach(edition => { edition.hidden = edition.dataset.edition !== language; });
   options.forEach(option => option.setAttribute('aria-pressed', String(option.dataset.language === language)));
+  if (trailer && trailerLanguage !== language) {
+    const suffix = language === 'en' ? '-en' : '';
+    trailer.poster = `images/bartz-server-trailer${suffix}.jpg`;
+    trailer.src = `images/bartz-server-trailer${suffix}.mp4`;
+    trailerLanguage = language;
+  }
   copy.textContent = strings.label;
   copy.lang = preview.lang = status.lang = language;
   copy.disabled = true;
